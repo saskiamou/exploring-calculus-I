@@ -1,8 +1,8 @@
 #ifndef DERIVATIVES_H
 #define DERIVATIVES_H
 
-#include "Math.h" // parent
-class Derivatives : public Math {
+#include "Calc.h" // parent
+class Derivatives : public Calc {
 public:
 };
 #endif

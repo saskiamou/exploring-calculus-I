@@ -1,8 +1,8 @@
 #ifndef INTEGRALS_H
 #define INTEGRALS_H
-#include "Math.h" // parent
+#include "Calc.h" // parent
 
-class Integrals : public Math {
+class Integrals : public Calc {
 public:
 };
 #endif

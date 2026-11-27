@@ -1,7 +1,9 @@
 #ifndef LIMITS_H
 #define LIMITS_H
 
-#include "Math.h" // parent
+#include "Calc.h" // parent
+
+
 
 using std::string;
 using exception;
@@ -12,7 +14,7 @@ using namespace boost::math::tools;
 using boost::lexical_cast;
 
 
-class Limits : public Math {
+class Limits : public Calc {
 public:
 /**    // cout << " Enter numbers of the polynomial in ascending degree: "
     // the limit of f(x) as x approaches n is y
