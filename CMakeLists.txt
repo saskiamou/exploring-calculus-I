@@ -1,5 +1,7 @@
+# Main build configuration
+
 cmake_minimum_required(VERSION 3.23)
-project(Related)
+project(exploring-calculus-I)
 add_executable(Related)
 
 
