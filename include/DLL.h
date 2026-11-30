@@ -1,5 +1,4 @@
-#ifndef DLL_H
-#define DLL_H
+#pragma once
 
 // DLL header file initializes functions and data members
 // item to be stored per node: class
@@ -8,11 +7,11 @@ class DLL {
 private:
     struct Node {
         // dataType [instance of a class], will use template
-        Node *prev;
-        Node *next;
+        // each node type has pointer to prv/nxt
+        Node<typeName T> *prev, next;
 
         // parameterized Node constructor initializes variables before body
-        Node(/*dataType*/) : /*data(type)*/, prev(nullptr), next(nullptr) {}
+        Node<T>() : , prev(nullptr), next(nullptr) {};
     };
 
     Node* head;
@@ -21,14 +20,17 @@ private:
 
 public:
     // class constructor/destructor
-    DLL();
-    ~DLL();
+    DLL(Node<T>){
+        head = NULL;
+        tail = NULL;
+        size = 0;
 
-    // Node functions
+    };
+    ~DLL(){};
+
+    // DLL functions
     listAppend(list, newNode) {};
     listAppendNode(list, dataValue) {};
     listSearch(list, dataValue) {};
 
 };
-
-#endif
