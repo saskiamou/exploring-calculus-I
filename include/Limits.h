@@ -1,10 +1,11 @@
-#ifndef LIMITS_H
-#define LIMITS_H
+#pragma once
+#include <iostream>
+#include <algorithm>
 
-#include "Calc.h" // parent
+using namespace std;
+// #include "Calc.h" // parent
 
-
-
+/*
 using std::string;
 using exception;
 using cout;
@@ -12,10 +13,24 @@ using std::pair;
 using namespace boost::math;
 using namespace boost::math::tools;
 using boost::lexical_cast;
+*/
 
-
-class Limits : public Calc {
+// v : public Calc 
+class Limits {
 public:
+    Limits(){};
+
+    int a;
+    int b;
+    static int printLim(int a, int b) {
+        int m = max(a, b);
+        return m;
+    };
+
+};
+
+
+
 /**    // cout << " Enter numbers of the polynomial in ascending degree: "
     // the limit of f(x) as x approaches n is y
     int x, y, n; // inheritable
@@ -37,13 +52,3 @@ public:
     double formula_format() {}
     double limPolynomial(polynomial<double> a, polynomial<double> b, polynomial<double>n) {}
 */
-    string printLim(int a, int b) {
-        //
-    };
-    
-};
-
-
-#endif
-
-

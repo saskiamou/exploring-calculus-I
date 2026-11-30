@@ -1,5 +1,6 @@
 #pragma once
 #include <iostream>
+#include "Limits.h"
 using namespace std;
 // DLL header file initializes functions and data members
 // item to be stored per node: class
