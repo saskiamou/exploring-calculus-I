@@ -46,12 +46,11 @@ public:
     };
 
     void print() const {
-
         // start at head
         const Node* curr = head;
         while (curr != nullptr) {
             // output the topic at current node
-            cout << curr->topic << ' ';
+            cout << curr->topic.a << ' ';
             // set the next node as current (moves down list)
             curr = curr->next;
         }

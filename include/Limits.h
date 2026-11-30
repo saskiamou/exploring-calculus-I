@@ -18,16 +18,17 @@ using boost::lexical_cast;
 // v : public Calc 
 class Limits {
 public:
-    Limits(){};
-
-    int a;
-    int b;
-    static int printLim(int a, int b) {
-        int m = max(a, b);
-        return m;
+    int a, b;
+    Limits(int a, int b) : a(a), b(b) {
+    }
+    int printLim(int a, int b) {
+        
+        return std::max(a, b);
     };
 
 };
+
+
 
 
 
