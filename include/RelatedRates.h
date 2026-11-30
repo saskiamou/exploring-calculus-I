@@ -11,6 +11,9 @@ public:
     void print() const override {
         std::cout << (a + b) << '\n';
     };
+    std::string name() const override {
+        return "Related Rates";
+    };
 };
 /* double x, y, t; //base, height, time
 double hypotenuse;

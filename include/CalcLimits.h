@@ -24,7 +24,10 @@ public:
     CalcLimits(int a, int b) : a(a), b(b) {
     };
     void print() const override {
-        cout << std::max(a, b);
+        cout << std::max(a, b) << '\n';
+    };
+    std::string name() const override {
+        return "Limits";
     };
 
 };

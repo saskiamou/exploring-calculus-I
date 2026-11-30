@@ -43,6 +43,7 @@ int main() {
     // appending address to topic obj
     list2.append(&l);
     list2.append(&rate);
+        // print class name (virtual function) 
     list2.print();
     
 

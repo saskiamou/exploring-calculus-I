@@ -53,8 +53,8 @@ public:
         while (curr != nullptr) {
             // output the topic at current node
             // cout << curr->topic << ' ';
+            std::cout << curr->topic->name() << '\n';
             curr->topic->print();
-            cout << ' ';
             // set the next node as current (moves down list)
             curr = curr->next;
         }

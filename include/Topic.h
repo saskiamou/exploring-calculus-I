@@ -8,7 +8,7 @@ class Topic {
 public:
     virtual ~Topic() = default;
     virtual void print() const = 0;
-
+    virtual std::string name() const = 0;
 };
 
 /** different typenames of templates of classes  
