@@ -2,6 +2,8 @@
 #include <iostream>
 #include <algorithm>
 
+#include "Topic.h"
+
 using namespace std;
 // #include "Calc.h" // parent
 
@@ -15,15 +17,14 @@ using namespace boost::math::tools;
 using boost::lexical_cast;
 */
 
-// v : public Calc 
-class Limits {
+
+class CalcLimits : public Topic {
 public:
     int a, b;
-    Limits(int a, int b) : a(a), b(b) {
-    }
-    int printLim(int a, int b) {
-        
-        return std::max(a, b);
+    CalcLimits(int a, int b) : a(a), b(b) {
+    };
+    void print() const override {
+        cout << std::max(a, b);
     };
 
 };

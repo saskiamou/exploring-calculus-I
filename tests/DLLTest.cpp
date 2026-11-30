@@ -1,27 +1,50 @@
 #include "DLL.h"
-#include "Limits.h"
+#include "CalcLimits.h"
 #include <iostream>
 using namespace std;
 
 
 int main() {
     // object template test
+    
+    /*
     DLL<int> list;
+    */
 
-    // append test
+        // append test
+    
+    /*
     list.append(5);
     list.append(8);
+    */
 
-    // print test
+        // print test
     // list.print();
 
     // append limits to DLL list test 
-    DLL<Limits> list1;
-    Limits l(1, 5);
+    
+    /*
+    DLL<CalcLimits> list1;
+    CalcLimits l(1, 5);
     std::cout << l.a << ' ' << l.b << ' ' << '\n';
     list1.append(l);
     list1.print();
+    */
  
+
+    // append multiple topics to DLL 
+    
+    /*
+    */
+    CalcLimits l(1, 5);
+    RelatedRates rate(1, 5);
+
+    DLL<Topic*> list2;
+    // appending address to topic obj
+    list2.append(&l);
+    list2.append(&rate);
+    list2.print();
+    
 
     return 0;
 }

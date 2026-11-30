@@ -2,7 +2,7 @@
 #define DERIVATIVES_H
 
 #include "Calc.h" // parent
-class Derivatives : public Calc {
+class Derivatives {
 public:
 };
 #endif

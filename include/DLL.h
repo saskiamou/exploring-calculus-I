@@ -1,6 +1,7 @@
 #pragma once
 #include <iostream>
-#include "Limits.h"
+#include "CalcLimits.h"
+#include "RelatedRates.h"
 using namespace std;
 // DLL header file initializes functions and data members
 // item to be stored per node: class
@@ -10,6 +11,8 @@ class DLL {
 private:
     struct Node {
         // dataType [instance of a class], will use template
+       /* Node<T>() : , prev(nullptr), next(nullptr) {};
+       */
         T topic;
         
         // each node type has pointer to prv/nxt
@@ -18,7 +21,6 @@ private:
         //Node<typeName T> *prev, next;
 
         // parameterized Node constructor initializes variables before body
-        //Node<T>() : , prev(nullptr), next(nullptr) {};
     };
 
     Node* head = nullptr;
@@ -31,7 +33,7 @@ public:
     DLL(){};
     ~DLL(){};
 
-    // append the reference to topic type T
+    // append the pointer of topic type T into the node
     void append(const T& topic) {
         Node* newNode = new Node{topic};
         if (tail == nullptr) {
@@ -50,7 +52,9 @@ public:
         const Node* curr = head;
         while (curr != nullptr) {
             // output the topic at current node
-            cout << curr->topic.a << ' ';
+            // cout << curr->topic << ' ';
+            curr->topic->print();
+            cout << ' ';
             // set the next node as current (moves down list)
             curr = curr->next;
         }

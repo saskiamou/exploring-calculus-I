@@ -3,7 +3,7 @@
 
 #include "Calc.h"
 
-class Optimization : public Calc {
+class Optimization {
 
 };
 #endif

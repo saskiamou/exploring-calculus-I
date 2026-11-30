@@ -4,12 +4,14 @@
 
 using namespace std;
 
-// autodiff include
-// #include <autodiff/forward/dual.hpp>
-// using namespace autodiff; 
 
-// express position as a function of times
-double RelatedRates::ladderHeight(double t) {
+
+/* autodiff include
+ #include <autodiff/forward/dual.hpp>
+ using namespace autodiff; 
+
+ express position as a function of times
+ double RelatedRates::ladderHeight(double t) {
     double y = 2;
     double x = 4; // base length * dx * 
     // Pythagorean Theorem: find height (or missing value)
@@ -27,11 +29,13 @@ int main() {
     cin >> t;
     cout << r.ladderHeight(t);
 }
-// ex: s(t) = 6 + 2(t);// Differentiate with Respect to Time (t)
+*
+ ex: s(t) = 6 + 2(t);// Differentiate with Respect to Time (t)
 
-/** Pass t as input auto applies chain rule 
+ Pass t as input auto applies chain rule 
  (dy/dt = dy/dx * dx/dt) -> gives velocity 
  ofpopo top of ladder
-*/
- // auto-diff differentiates a function with respect to 
- // time
+
+  auto-diff differentiates a function with respect to 
+  time
+ */

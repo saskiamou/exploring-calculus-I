@@ -1,16 +1,19 @@
-#ifndef RELATEDRATES_H
-#define RELATEDRATES_H
+#pragma once
 
-#include "Calc.h"
 #include <cmath>
 #include <iostream>
-#include <iomanip>
+#include "Topic.h"
 
-class RelatedRates : public Calc {
+class RelatedRates : public Topic {
 public:
-    double x, y, t; //base, height, time
-    double hypotenuse;
-    double d_dx;
-    double ladderHeight(double t);
+    int a, b;
+    RelatedRates(int a, int b) : a(a), b(b){};
+    void print() const override {
+        std::cout << (a + b) << '\n';
+    };
 };
-#endif
+/* double x, y, t; //base, height, time
+double hypotenuse;
+double d_dx;
+double ladderHeight(double t);
+*/

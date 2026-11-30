@@ -2,7 +2,7 @@
 #define INTEGRALS_H
 #include "Calc.h" // parent
 
-class Integrals : public Calc {
+class Integrals : {
 public:
 };
 #endif
