@@ -1,7 +1,9 @@
 #include "DLL.h"
 #include "CalcLimits.h"
+#include "Derivatives.h"
+#include "RelatedRates.h"
+#include "Optimization.h"
 #include <iostream>
-using namespace std;
 
 
 int main() {
@@ -36,13 +38,19 @@ int main() {
     
     /*
     */
-    CalcLimits l(1, 5);
+    
+
+    CalcLimits lim(1, 5);
+    Derivatives der('x', 'y');
     RelatedRates rate(1, 5);
+    Optimization opt(1, 5);
 
     DLL<Topic*> list2;
     // appending address to topic obj
-    list2.append(&l);
+    list2.append(&lim);
+    list2.append(&der);
     list2.append(&rate);
+    list2.append(&opt);
         // print class name (virtual function) 
     list2.print();
     
@@ -51,8 +59,4 @@ int main() {
 }
 /*compile
 g++ -I .\include .\tests\DLLTest.cpp -o dll.exe
-*/
-
-// append limits test compile
-/*g++ -I .\include .\tests\DLLTest.cpp -o dll.exe
 */

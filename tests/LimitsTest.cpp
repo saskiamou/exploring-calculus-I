@@ -8,8 +8,9 @@ int main() {
     int b = 5;
     // cout << Limits<int>::printLim(a, b);
     
-    CalcLimits l;
-    l.print(1, 5);
+    CalcLimits l(a, b);
+    l.print();
+    cout << l.name();
 
 
     return 0;

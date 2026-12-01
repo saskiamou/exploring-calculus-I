@@ -1,8 +1,8 @@
 #pragma once
-#include <iostream>
+
 #include "CalcLimits.h"
 #include "RelatedRates.h"
-using namespace std;
+
 // DLL header file initializes functions and data members
 // item to be stored per node: class
 template<typename T>
@@ -53,7 +53,7 @@ public:
         while (curr != nullptr) {
             // output the topic at current node
             // cout << curr->topic << ' ';
-            std::cout << curr->topic->name() << '\n';
+            cout << curr->topic->name() << '\n';
             curr->topic->print();
             // set the next node as current (moves down list)
             curr = curr->next;

@@ -1,8 +1,17 @@
-#ifndef DERIVATIVES_H
-#define DERIVATIVES_H
+#pragma once
 
-#include "Calc.h" // parent
-class Derivatives {
+#include "Topic.h"
+
+class Derivatives : public Topic {
 public:
+    char x, y;
+    // initialize values passed to constructor to arguments
+    Derivatives(char x, char y) : x(x), y(y) {};
+    // override parent class virtual functions 
+    void print() const override {
+        cout << 'd' << x << ' ' << 'd' << y << '\n';
+    };
+    string name() const override {
+        return "Derivatives";
+    };
 };
-#endif

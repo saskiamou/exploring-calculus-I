@@ -1,9 +1,15 @@
-#ifndef OPTIMIZATION_H
-#define OPTIMIZATION_H
+#pragma once
 
-#include "Calc.h"
+#include "Topic.h"
 
-class Optimization {
-
+class Optimization : public Topic {
+public: 
+    int x, y;
+    Optimization(int x, int y) : x(x), y(y) {};
+    void print() const override {
+        cout << (x * y) << '\n';
+    };
+    string name() const override {
+        return "Optimization";
+    };
 };
-#endif

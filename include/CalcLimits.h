@@ -1,11 +1,7 @@
 #pragma once
-#include <iostream>
-#include <algorithm>
 
 #include "Topic.h"
-
-using namespace std;
-// #include "Calc.h" // parent
+#include <algorithm>
 
 /*
 using std::string;
@@ -24,9 +20,9 @@ public:
     CalcLimits(int a, int b) : a(a), b(b) {
     };
     void print() const override {
-        cout << std::max(a, b) << '\n';
+        cout << max(a, b) << '\n';
     };
-    std::string name() const override {
+    string name() const override {
         return "Limits";
     };
 
