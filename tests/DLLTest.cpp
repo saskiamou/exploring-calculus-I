@@ -51,7 +51,14 @@ int main() {
     list2.append(&der);
     list2.append(&rate);
     list2.append(&opt);
-        // print class name (virtual function) 
+
+    // search list for a topic name
+    string topicName = "Limits";
+    bool t = list2.search(topicName);
+    // return 1 if topic found
+    cout << t << '\n';
+        // print class name (virtual function)
+
     list2.print();
     
 
