@@ -1,28 +1,17 @@
-#include "Limits.h"
 #include <iostream>
-#include <string>
+#include "CalcLimits.h"
 
-using namespace std;
+int main() {
+    int a = 1;
+    int b = 5;
+    
+    CalcLimits l(a, b);
+    l.print();
+    cout << l.name();
 
-/** std::array<double> d3a = {{1, 2, 4, 5}};
-std::array<double> d3b = {{b_term}};
-
-polynomial<double> a(d3a.begin(), d3a.end());
-polynomial<double> b(d3a.begin(), d3a.end());
-
-
-double limPolynomial(a, b, n) {
-    s = a + b;
+    return 0;
 }
+
+/*compile
+g++ -I .\include .\src\CalcLimits.cpp -o lim.exe
 */
-
-int a, b;
-string function = "aFunction";
-int var = a;
-int target = b;
-
-char lim = y;
-
-string printLimit(a, b) {
-    cout << "The limit of" << function << " as " << var << " approaches " << target << " is" << lim << endl;
-}

@@ -12,6 +12,9 @@ public:
     string name() const override {
         return "Related Rates";
     };
+    string about() const override {
+        return "Two or more equations that are related by an equation that change over time. It finds an unknown rate from known ones. ";
+    };
 };
 /* double x, y, t; //base, height, time
 double hypotenuse;

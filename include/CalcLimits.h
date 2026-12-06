@@ -25,6 +25,9 @@ public:
     string name() const override {
         return "Limits";
     };
+    string about() const override {
+        return "The value a function f(x) approaches as x gets closer to a. ";
+    };
 
 };
 

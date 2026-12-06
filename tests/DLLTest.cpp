@@ -53,14 +53,13 @@ int main() {
     list2.append(&opt);
 
     // search list for a topic name
-    string topicName = "Limits";
-    bool t = list2.search(topicName);
-    // return 1 if topic found
-    cout << t << '\n';
-        // print class name (virtual function)
-
+    string topicName;
+    cout << "Choose a Calculus Topic: " << endl;
     list2.print();
-    
+    getline(cin, topicName);
+    // return if topic found
+    cout << list2.search(topicName);
+        // print class name (virtual function)
 
     return 0;
 }

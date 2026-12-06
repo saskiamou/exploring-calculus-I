@@ -1,6 +1,8 @@
-#include "Math.h"
+#include "Topic.h"
 #include <iostream>
 using namespace std;
+
+void ask(const DLL)
 
 int main()
 {

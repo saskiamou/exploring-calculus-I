@@ -48,7 +48,7 @@ public:
     };
 
     // t/f read argument as string "topic name" 
-    bool search(const string& topicName) const {
+    string search(const string& topicName) const {
         // start at head node
         const Node* curr = head;
         while (curr != nullptr) {
@@ -57,12 +57,13 @@ public:
             // (virtual function called on pointed topic obj) holds same topic name string value
             // 
             if (curr->topic->name() == topicName) {
-                return true;
+                cout << "The definition of the topic you chose is: " << endl; 
+                return curr->topic->about();
             }
             // move down the list(update)
             curr = curr->next;
-        }
-        return false;
+        };
+        return "Topic not found. Enter a new topic: ";
     };
 
     void print() const {

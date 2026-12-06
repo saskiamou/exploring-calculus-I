@@ -14,4 +14,7 @@ public:
     string name() const override {
         return "Derivatives";
     };
+    string about() const override {
+        return "The instantaneous rate of change of a function that is also known as the slope of the tangent line. ";
+    };
 };

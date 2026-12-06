@@ -12,4 +12,7 @@ public:
     string name() const override {
         return "Optimization";
     };
+    string about() const override {
+        return "The process of finding the maximum or minimum values of a function to determine the critical points. ";
+    };
 };
