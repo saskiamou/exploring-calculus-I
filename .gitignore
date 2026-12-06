@@ -1,2 +1,2 @@
-# Ignore ephemeral build files
-build/
+# Ignore executables
+/bin/
