@@ -1,7 +1,6 @@
 #pragma once
 
-#include "CalcLimits.h"
-#include "RelatedRates.h"
+#include "Topic.h"
 
 // DLL header file initializes functions and data members
 // item to be stored per node: class
@@ -11,16 +10,10 @@ class DLL {
 private:
     struct Node {
         // dataType [instance of a class], will use template
-       /* Node<T>() : , prev(nullptr), next(nullptr) {};
-       */
         T topic;
-        
         // each node type has pointer to prv/nxt
         Node* prev = nullptr;
         Node* next = nullptr;
-        //Node<typeName T> *prev, next;
-
-        // parameterized Node constructor initializes variables before body
     };
 
     Node* head = nullptr;
